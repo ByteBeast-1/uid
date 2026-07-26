@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Select Trainer | Serenity Yoga</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="immersive-body">
+
+    <header class="navbar">
+        <div class="nav-logo">Serenity Yoga</div>
+        <nav class="nav-links">
+            <a href="booking-options.html" style="color: #81c784; font-weight: 600;">⬅ Back to Time Selection</a>
+        </nav>
+    </header>
+
+    <div class="immersive-wrapper">
+
+        <!-- LEFT SIDE: Dynamic Trainer Image -->
+        <div class="immersive-image" id="trainerImageBg"
+            style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop');">
+            <div class="image-overlay-glass" style="bottom: 40px; position: absolute; max-width: 350px;">
+                <p class="pre-title">Your Guide</p>
+                <h1 id="trainerNameDisplay">Loading...</h1>
+                <div class="trainer-rating mt-10" id="trainerRatingDisplay">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE: Selection UI -->
+        <div class="immersive-content">
+            <div class="content-inner">
+                <h2 class="section-title">Choose Your Guide</h2>
+                <p class="section-subtitle">Select the perfect instructor for your journey.</p>
+
+                <div class="booking-section mt-30">
+                    <label class="premium-label" id="trainerCategoryLabel">Available Instructors</label>
+                    <!-- Javascript will fill this automatically based on Yoga or Meditation! -->
+                    <select id="trainerDropdown" class="premium-select" onchange="updateTrainerPage()">
+                    </select>
+                </div>
+
+                <div class="booking-section mt-30 p-20"
+                    style="background: #f9fbf9; border-radius: 15px; border-left: 4px solid #66bb6a;">
+                    <h3 style="margin-bottom: 5px;">Specialization</h3>
+                    <p id="trainerSpecDisplay" style="color:#555; font-size:15px; margin-bottom: 20px;">Loading...</p>
+                    <button class="btn-ghost w-100" onclick="openVideoModal()">▶ Watch Intro Video</button>
+                </div>
+
+                <!-- ACTION BUTTON -->
+                <div class="booking-action mt-40">
+                    <button class="btn-premium w-100" onclick="confirmTrainerAndGoToRegister()">Continue to Registration
+                        ➔</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- VIDEO MODAL WITH YOUTUBE EMBED -->
+    <div id="videoModal" class="modal" onclick="if(event.target === this) closeVideoModal()">
+        <div class="modal-content"
+            style="background: transparent; box-shadow: none; max-width: 800px; position: relative;">
+            <!-- More prominent Close Button -->
+            <button class="modal-close-btn" onclick="closeVideoModal()" title="Close Video">
+                <span>&times;</span>
+            </button>
+
+            <!-- Loading Indicator -->
+            <div id="videoLoading"
+                style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; display: none; flex-direction: column; align-items: center; gap: 10px;">
+                <div class="spinner"></div>
+                <p style="font-size: 14px; opacity: 0.8;">Unfolding the experience...</p>
+            </div>
+
+            <div id="videoWrapper"
+                style="position: relative; padding-bottom: 56.25%; height: 0; border-radius: 15px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5); background: #000;">
+                
+                <!-- LOCAL VIDEO PLAYER (Reliable) -->
+                <video id="localVideo" controls 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: none;">
+                    <source src="assets/videos/intro.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <!-- YOUTUBE IFRAME (Fallback) -->
+                <iframe id="trainerVideoFrame" src=""
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+                    allow="autoplay; fullscreen"
+                    onload="document.getElementById('videoLoading').style.display='none'"></iframe>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

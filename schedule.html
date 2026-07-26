@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule | Serenity Yoga</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="schedule-body">
+
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+    <div class="nav-logo">Serenity Yoga</div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="schedule.html" style="color: #81c784; font-weight: 600;">Classes</a>
+        <a href="breathe.html">Zen Room ✨</a>
+        <a href="index.html#help">Help</a>
+        <a href="login.html" class="nav-login">Login</a>
+    </nav>
+</header>
+
+<!-- SCHEDULE HERO -->
+<section class="schedule-hero">
+    <div class="schedule-hero-content">
+        <h1>Find Your Perfect Class</h1>
+        <p>Choose your path to inner peace. Filter by practice and mode.</p>
+    </div>
+</section>
+
+<!-- SELECTION CONTROLS (Cleaned up - No duplicates!) -->
+<div class="controls-container">
+    <!-- Category Selection (Yoga vs Meditation) -->
+    <div class="category-tabs">
+        <button class="tab-btn active" onclick="setCategory('Yoga', this)">
+            🌿 Yoga
+        </button>
+        <button class="tab-btn" onclick="setCategory('Meditation', this)">
+            🧘 Meditation
+        </button>
+    </div>
+
+    <!-- LEVEL FILTER (Jyothish's Requirement) -->
+    <select id="levelFilter" class="premium-select" onchange="setLevel(this.value)" style="width: auto; padding: 10px 20px; border-radius: 30px; font-weight: 500; cursor: pointer; border: 2px solid #e8f5e9;">
+        <option value="All">All Experience Levels</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+    <!-- Mode Selection (Online vs Offline) -->
+    <div class="mode-toggle">
+        <button class="mode-btn active" onclick="setMode('Offline', this)">Studio (Offline)</button>
+        <button class="mode-btn" onclick="setMode('Online', this)">Live (Online)</button>
+    </div>
+</div>
+
+<!-- DYNAMIC CLASS GRID -->
+<div class="container">
+    <div class="class-grid" id="classGrid">
+        <!-- JavaScript will inject classes here dynamically -->
+    </div>
+</div>
+
+<!-- RULES & GUIDELINES SECTION -->
+<section class="rules-section">
+    <div class="container">
+        <h2>Class Guidelines & Rules</h2>
+        <div class="rules-grid">
+            <div class="rule-card">
+                <h3>🕒 Punctuality</h3>
+                <p>Please arrive or log in 10 minutes before the class starts. Late entries disrupt the flow and will not be permitted after 5 minutes.</p>
+            </div>
+            <div class="rule-card">
+                <h3>🧘 Preparation</h3>
+                <p>For offline classes, bring your own mat for hygiene. For online classes, ensure a quiet space, good internet, and keep your camera on.</p>
+            </div>
+            <div class="rule-card">
+                <h3>🥗 Health & Diet</h3>
+                <p>Avoid heavy meals 2 hours prior to the session. Inform your instructor about any injuries or health conditions before class begins.</p>
+            </div>
+            <div class="rule-card">
+                <h3>❌ Cancellations</h3>
+                <p>If you need to cancel, please do so at least 12 hours in advance to allow waitlisted students to join.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #003214; color: rgba(255,255,255,0.7); text-align: center; padding: 20px; margin-top: 40px; font-size: 14px;">
+    <p>&copy; 2024 Serenity Yoga. Crafted for UID Project.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

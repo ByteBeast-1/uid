@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In | Serenity Yoga</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600&family=Poppins:wght@300;400;500;600;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="reel-login-body">
+
+    <!-- Minimal Back Button -->
+    <a href="index.html" class="reel-back-btn">⬅ Back to Home</a>
+
+    <!-- THE MAIN LOGIN AREA -->
+    <div class="reel-login-container">
+
+        <!-- CINEMATIC MIST LAYERS -->
+        <div class="mist-layer mist-1"></div>
+        <div class="mist-layer mist-2"></div>
+
+        <!-- THE FLOATING GLASS FORM -->
+        <div class="glass-login-card">
+            <div class="glass-icon">✨</div>
+
+            <!-- IDs added here so JS can change text between Login & Sign Up modes -->
+            <h1 class="glass-title" id="formTitle">Welcome Back</h1>
+            <p class="glass-subtitle" id="formSubtitle">Inhale the future, exhale the past.</p>
+
+            <form id="glassAuthForm">
+                <div class="glass-input-group">
+                    <input type="text" id="reelUsername" required>
+                    <label>Username</label>
+                </div>
+
+                <div class="glass-input-group">
+                    <input type="password" id="reelPass" required>
+                    <label>Password</label>
+                </div>
+
+                <div class="glass-input-group" id="confirmPassGroup" style="display: none;">
+                    <input type="password" id="reelConfirmPass">
+                    <label>Confirm Password</label>
+                </div>
+
+                <p id="reelError" class="glass-error" style="display: none;"></p>
+
+                <div class="auth-btn-group">
+                    <button type="button" class="glass-btn" id="loginBtn" onclick="handleLogin()">
+                        <span>Login</span>
+                    </button>
+                    <button type="button" class="glass-btn secondary-glass-btn" id="signupBtn" onclick="handleSignUp()">
+                        <span>Sign Up</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

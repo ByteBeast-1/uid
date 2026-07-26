@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Options | Serenity Yoga</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="immersive-body">
+
+<!-- MINIMAL NAVBAR (Keeps user focused) -->
+<header class="navbar">
+    <div class="nav-logo">Serenity Yoga</div>
+    <nav class="nav-links">
+        <a href="schedule.html" style="color: #81c784; font-weight: 600;">⬅ Back to Schedule</a>
+    </nav>
+</header>
+
+<div class="immersive-wrapper">
+    
+    <!-- LEFT SIDE: Edge-to-Edge Calming Image -->
+    <div class="immersive-image" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=2000');">
+        <div class="image-overlay-glass">
+            <p class="pre-title">You are booking</p>
+            <h1 id="selectedTitle">Class Title</h1>
+            <p class="instructor-name">with <strong id="selectedInstructor">Instructor Name</strong></p>
+            <div class="mode-badge" id="selectedMode">Mode</div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE: The Options -->
+    <div class="immersive-content">
+        <div class="content-inner">
+            <h2 class="section-title">Select Your Details</h2>
+            <p class="section-subtitle">Take a deep breath. Choose a time that fits your flow.</p>
+            
+            <!-- TIMINGS -->
+            <div class="booking-section">
+                <h3>1. Select a Time</h3>
+                <div class="timing-options">
+                    <button class="time-btn" onclick="selectTime('07:00 AM', this)">07:00 AM</button>
+                    <button class="time-btn" onclick="selectTime('09:30 AM', this)">09:30 AM</button>
+                    <button class="time-btn" onclick="selectTime('06:00 PM', this)">06:00 PM</button>
+                </div>
+                <p id="timeError" style="color: #d32f2f; font-size: 13px; display: none; margin-top: 10px;">Please select a time.</p>
+            </div>
+
+            <!-- SEATS -->
+            <div class="booking-section mt-30">
+                <h3>2. Number of Persons</h3>
+                
+                <div class="seat-flex">
+                    <div class="seat-selector">
+                        <button class="qty-btn" onclick="changeSeats(-1)">-</button>
+                        <span id="seatCount" class="seat-count">1</span>
+                        <button class="qty-btn" onclick="changeSeats(1)">+</button>
+                    </div>
+
+                    <div class="seat-availability-glass">
+                        <p>Total Capacity: <strong>20</strong></p>
+                        <p>Seats Remaining: <strong id="seatsRemaining" style="color: #2e7d32;">19</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ACTION BUTTON -->
+            <div class="booking-action mt-40">
+                <button class="btn-premium w-100" onclick="confirmBookingOptions()">Continue to Registration ➔</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zen Room | Serenity Yoga</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="breathe-body">
+
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+    <div class="nav-logo">Serenity Yoga</div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Classes</a>
+        <a href="breathe.html" style="color: #81c784; font-weight: 600;">Zen Room ✨</a>
+        <a href="login.html" class="nav-login">Login</a>
+    </nav>
+</header>
+
+<div class="breathe-container mt-100">
+    
+    <div class="breathe-text-box">
+        <h1 style="font-family: 'Lora', serif; font-size: 40px; margin-bottom: 10px;">Find Your Center</h1>
+        <p style="color: #a3c4b0; font-size: 16px; font-weight: 300;">Before you book a class, take 30 seconds to breathe with us.</p>
+    </div>
+
+    <!-- The Interactive Breathing Circle -->
+    <div class="circle-container">
+        <div class="breathe-circle" id="breatheCircle"></div>
+        <div class="pointer-container" id="pointerContainer">
+            <span class="pointer"></span>
+        </div>
+        <div class="gradient-circle"></div>
+        <h2 id="breatheText" class="breathe-text">Inhale...</h2>
+    </div>
+
+    <button class="btn-ghost mt-40" onclick="window.location.href='schedule.html'" style="color: white; border-color: rgba(255,255,255,0.3);">
+        I feel relaxed. View Classes ➔
+    </button>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

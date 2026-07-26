@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Serenity Yoga & Meditation</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="nav-logo">Serenity Yoga</div>
+        <nav class="nav-links">
+            <a href="index.html" style="color: #6B8E7B; font-weight: 600;">Home</a>
+            <a href="#about">About</a>
+            <a href="schedule.html">Classes</a>
+            <a href="breathe.html">Zen Room ✨</a>
+            <a href="#help">Help</a>
+            <a href="login.html" class="nav-login">Login</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <!-- Animated Event Badge -->
+        <div class="event-badge">
+            <span id="eventText">🌟 International Yoga Day – June 21</span>
+        </div>
+
+        <div class="overlay">
+            <h1>Serenity Begins Within</h1>
+            <p>Elevate Your Mind. Strengthen Your Body. Discover Inner Peace.</p>
+
+            <div style="margin-top:20px;">
+                <button onclick="window.location.href='schedule.html'">View Schedule</button>
+                <button class="secondary-btn" onclick="window.location.href='login.html'"
+                    style="margin-left:15px;">Member Login</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE THE FLOW (VIDEO SECTION) -->
+    <section class="home-video-section">
+        <div class="home-video-container">
+
+            <div class="home-video-text">
+                <h2>Experience the Flow</h2>
+                <p>Take a glimpse into our tranquil studio spaces and see how our expert guides help you achieve
+                    ultimate mind-body harmony.</p>
+            </div>
+
+            <div class="home-video-wrapper">
+                <iframe class="home-video-iframe"
+                    src="https://www.youtube.com/embed/v7AYKMP6rOE?autoplay=1&mute=1&loop=1&playlist=v7AYKMP6rOE&controls=0&showinfo=0&modestbranding=1"
+                    allow="autoplay; encrypted-media" allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS SECTION -->
+    <section class="events-section">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 40px;">Upcoming Classes & Events</h2>
+
+            <div class="card-grid">
+                <!-- Event 1 -->
+                <div class="card event-card">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800&auto=format&fit=crop"
+                        alt="Yoga">
+                    <div class="event-date">JUNE 21</div>
+                    <h3>Sunrise Vinyasa Event</h3>
+                    <p>Start your weekend with a special 90-minute extended outdoor flow. Suitable for all levels.</p>
+                    <button class="btn-ghost event-book-btn" onclick="window.location.href='schedule.html'">Book
+                        Spot</button>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="card event-card">
+                    <img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?q=80&w=800&auto=format&fit=crop"
+                        alt="Meditation">
+                    <div class="event-date">JULY 10</div>
+                    <h3>7-Day Meditation Retreat</h3>
+                    <p>Disconnect from the digital world. Reconnect with your inner calm and focus in this guided
+                        retreat.</p>
+                    <button class="btn-ghost event-book-btn" onclick="window.location.href='schedule.html'">Book
+                        Spot</button>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="card event-card">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop"
+                        alt="Nature">
+                    <div class="event-date">AUG 05</div>
+                    <h3>Beginner Wellness Workshop</h3>
+                    <p>Never tried Yoga? This workshop breaks down the foundational poses in a safe, welcoming
+                        environment.</p>
+                    <button class="btn-ghost event-book-btn" onclick="window.location.href='schedule.html'">Book
+                        Spot</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <h2>Our Philosophy</h2>
+        <p>
+            Serenity Yoga & Meditation is a holistic wellness platform designed to help
+            individuals reconnect with their inner balance. Our structured sessions and
+            expert guides are thoughtfully curated to reduce stress, improve flexibility,
+            and enhance your overall well-being.
+        </p>
+    </section>
+
+    <!-- HELP SECTION -->
+    <section class="help-section" id="help">
+        <h2>Need Help?</h2>
+        <div class="help-container">
+            <div class="faq-box">
+                <h3 style="color:#2e7d32; margin-bottom:15px;">Frequently Asked Questions</h3>
+                <p><strong>How do I register?</strong><br>Click "View Schedule", pick a class, and follow the simple
+                    steps.</p>
+                <p><strong>Are online classes available?</strong><br>Yes, we offer both studio (offline) and live
+                    (online) sessions.</p>
+                <p><strong>Can I change my instructor?</strong><br>Yes, you can choose your preferred guide during the
+                    booking process.</p>
+            </div>
+
+            <div class="contact-box">
+                <h3 style="color:#2e7d32; margin-bottom:15px;">Contact Us</h3>
+                <p>📧 Email: support@serenityyoga.com</p>
+                <p>📞 Phone: +91 98765 43210</p>
+                <p>📍 Location: Coimbatore, Tamil Nadu</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+        style="background: #003214; color: rgba(255,255,255,0.7); text-align: center; padding: 20px; font-size: 14px;">
+        <p>&copy; 2024 Serenity Yoga. Crafted for UID Project.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

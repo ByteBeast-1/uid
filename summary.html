@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Secure Checkout | Serenity Yoga</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- PDF Generation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body class="checkout-body">
+
+    <!-- Absolute Back Button (Undo/Edit Requirement) -->
+    <a href="register.html" class="checkout-back-btn no-print">
+        <span>⬅</span> Edit Details
+    </a>
+
+    <div class="checkout-layout">
+
+        <!-- LEFT SIDE: The Premium Ticket/Receipt -->
+        <div class="checkout-left">
+
+            <!-- We only print this specific ticket area for the PDF -->
+            <div class="ticket-wrapper" id="receiptArea">
+                <div class="ticket-header">
+                    <div class="ticket-logo">Serenity Yoga</div>
+                    <div class="ticket-badge">Official Receipt</div>
+                </div>
+
+                <div class="ticket-body">
+                    <h2 class="ticket-title">Booking Summary</h2>
+                    <p class="ticket-subtitle">Review your journey details</p>
+
+                    <div class="ticket-details">
+                        <div class="t-row">
+                            <span class="t-label">🧘 Class</span>
+                            <span class="t-value" id="sumClass">...</span>
+                        </div>
+                        <div class="t-row">
+                            <span class="t-label">👤 Guide</span>
+                            <span class="t-value" id="sumTrainer">...</span>
+                        </div>
+                        <div class="t-row">
+                            <span class="t-label">🕒 Time</span>
+                            <span class="t-value" id="sumTime">...</span>
+                        </div>
+                        <div class="t-row">
+                            <span class="t-label">👥 Guests</span>
+                            <span class="t-value" id="sumPersons">...</span>
+                        </div>
+                        <div class="t-row" id="participantsRow"
+                            style="flex-direction:column; align-items:flex-start; gap:4px;">
+                            <span class="t-label">🧑‍🤝‍🧑 Participants</span>
+                            <span class="t-value" id="sumParticipants"
+                                style="font-size:13px; line-height:1.7;">...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ticket tear line -->
+                <div class="ticket-divider"></div>
+
+                <div class="ticket-footer">
+                    <div class="fee-calc">
+                        <span>Base Fee</span>
+                        <span>₹500 / person</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Total Payable</span>
+                        <span class="total-price">₹<span id="sumTotal">500</span></span>
+                    </div>
+                    <p class="ticket-thanks">Thank you for choosing peace.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: Secure Payment Portal -->
+        <div class="checkout-right no-print">
+            <div class="payment-container">
+                <div class="secure-header">
+                    <span class="lock-icon">🔒</span>
+                    <h2>Secure Payment</h2>
+                </div>
+                <p class="payment-subtitle">All transactions are secure and encrypted.</p>
+
+                <form id="paymentForm" class="premium-payment-form mt-30">
+                    <label class="premium-label">Cardholder Name</label>
+                    <input type="text" id="cardName" placeholder="Name on Card" required class="pay-input">
+
+                    <label class="premium-label mt-20">Card Number</label>
+                    <div class="card-input-wrapper">
+                        <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="16" required
+                            class="pay-input">
+                        <span class="card-icon">💳</span>
+                    </div>
+
+                    <div class="pay-row mt-20">
+                        <div class="pay-col">
+                            <label class="premium-label">Expiry Date</label>
+                            <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" required class="pay-input">
+                        </div>
+                        <div class="pay-col">
+                            <label class="premium-label">CVV</label>
+                            <input type="password" id="cvv" placeholder="•••" maxlength="3" required class="pay-input">
+                        </div>
+                    </div>
+
+                    <p id="paymentError" class="error-msg">Please fill all payment details correctly.</p>
+
+                    <button type="button" class="btn-pay mt-40" onclick="processPayment()">
+                        Pay ₹<span id="btnTotalText">500</span> & Confirm
+                    </button>
+
+                    <p class="trust-badge mt-20">✅ 256-bit SSL Encryption Guaranteed</p>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
